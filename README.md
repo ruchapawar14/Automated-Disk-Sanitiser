@@ -6,24 +6,24 @@ A Python-based automation tool that detects and removes duplicate files using **
 
 ## ✨ Features
 
-- 🔍 Detects duplicate files using MD5 checksum
-- 🗑️ Automatically removes duplicate files while retaining one original copy
-- 📝 Generates timestamp-based log reports
-- 📧 Sends log reports via email
-- ⏰ Supports scheduled execution
-- 💻 Command-line interface
-- ✅ Directory validation and error handling
+- Detects duplicate files using MD5 checksum
+- Automatically removes duplicate files while retaining one original copy
+- Generates timestamp-based log reports
+- Sends log reports via email
+- Supports scheduled execution
+- Command-line interface
+- Directory validation and error handling
 
 ---
 
 ## 🛠️ Technologies Used
 
-- 🐍 Python 3
-- 🔐 Hashlib (MD5)
-- 📁 OS Module
-- ⏳ Schedule
-- 📨 SMTP
-- 🔒 SSL
+- Python 3
+- Hashlib (MD5)
+- OS Module
+- Schedule
+- SMTP
+- SSL
 
 ---
 
