@@ -1,4 +1,4 @@
-# 💽 Automated Disk Sanitiser
+# Automated Disk Sanitiser
 
 A Python-based automation tool that detects and removes duplicate files using **MD5 checksum comparison**. The application automatically generates log reports, sends them via email, and supports scheduled execution for periodic disk cleanup.
 
