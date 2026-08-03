@@ -1,35 +1,33 @@
-# Automated Disk Sanitiser
+# 💽 Automated Disk Sanitiser
 
-## Overview
-
-Automated Disk Sanitiser is a Python-based automation tool that detects and removes duplicate files using MD5 checksum comparison. The application automatically generates log reports, sends them via email, and supports scheduled execution for periodic disk cleanup.
+A Python-based automation tool that detects and removes duplicate files using **MD5 checksum comparison**. The application automatically generates log reports, sends them via email, and supports scheduled execution for periodic disk cleanup.
 
 ---
 
-## Features
+## ✨ Features
 
-- Detects duplicate files using MD5 checksum
-- Automatically removes duplicate files while retaining one original copy
-- Generates timestamp-based log reports
-- Sends log reports via email
-- Supports scheduled execution
-- Command-line interface
-- Directory validation and error handling
-
----
-
-## Technologies Used
-
-- Python 3
-- Hashlib (MD5)
-- OS Module
-- Schedule
-- SMTP
-- SSL
+- 🔍 Detects duplicate files using MD5 checksum
+- 🗑️ Automatically removes duplicate files while retaining one original copy
+- 📝 Generates timestamp-based log reports
+- 📧 Sends log reports via email
+- ⏰ Supports scheduled execution
+- 💻 Command-line interface
+- ✅ Directory validation and error handling
 
 ---
 
-## Project Structure
+## 🛠️ Technologies Used
+
+- 🐍 Python 3
+- 🔐 Hashlib (MD5)
+- 📁 OS Module
+- ⏳ Schedule
+- 📨 SMTP
+- 🔒 SSL
+
+---
+
+## 📂 Project Structure
 
 ```text
 Automated-Disk-Sanitiser/
@@ -43,7 +41,7 @@ Automated-Disk-Sanitiser/
 
 ---
 
-## Installation
+## 🚀 Installation
 
 Clone the repository:
 
@@ -65,40 +63,40 @@ pip install schedule
 
 ---
 
-## Configuration
+## ⚙️ Configuration
 
-Before running the application, open **AutomatedDiskSanitiser.py** and configure your Gmail credentials:
+Update the following credentials in **AutomatedDiskSanitiser.py** before running the application:
 
 ```python
 sender_email = "your_email@gmail.com"
 app_password = "your_gmail_app_password"
 ```
 
-> **Note:** Use a Gmail **App Password** instead of your Gmail account password.
+> **Note:** Use a Gmail **App Password**, not your regular Gmail password.
 
 ---
 
-## How to Run
+## ▶️ How to Run
 
-### Display Help
+### 📖 Display Help
 
 ```bash
 python AutomatedDiskSanitiser.py --h
 ```
 
-### Display Usage
+### 📋 Display Usage
 
 ```bash
 python AutomatedDiskSanitiser.py --u
 ```
 
-### Run the Application
+### ▶️ Run the Application
 
 ```bash
 python AutomatedDiskSanitiser.py 30 Demo LogFiles receiver@gmail.com
 ```
 
-### Command-Line Arguments
+### 📝 Command-Line Arguments
 
 | Argument | Description |
 |----------|-------------|
@@ -109,20 +107,20 @@ python AutomatedDiskSanitiser.py 30 Demo LogFiles receiver@gmail.com
 
 ---
 
-## Output
+## 📌 Output
 
-The application performs the following tasks:
+The application will:
 
-- Scans the specified directory.
-- Detects duplicate files using MD5 checksum.
-- Deletes duplicate files while retaining one original copy.
-- Generates a log report.
-- Sends the log report as an email attachment.
-- Repeats the process at the specified time interval.
+- 📂 Scan the specified directory
+- 🔍 Detect duplicate files
+- 🗑️ Remove duplicate files
+- 📝 Generate a log report
+- 📧 Send the log report as an email attachment
+- 🔄 Repeat the process at the specified time interval
 
 ---
 
-## Example
+## 💡 Example
 
 ```bash
 python AutomatedDiskSanitiser.py 30 Demo LogFiles example@gmail.com
@@ -130,12 +128,12 @@ python AutomatedDiskSanitiser.py 30 Demo LogFiles example@gmail.com
 
 ---
 
-## Author
+## 👨‍💻 Author
 
 **Rucha Hanumant Pawar**
 
 ---
 
-## License
+## 📜 License
 
 This project is developed for educational purposes.
